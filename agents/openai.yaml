@@ -1,0 +1,4 @@
+interface:
+  display_name: "秋拾音效助手skill"
+  short_description: "看截图、短片或脚本，从秋拾短片音效库挑选声音，生成一个可试听的项目网页"
+  default_prompt: "请用 $qiushi-sound-design 检查秋拾短片音效库，结合我的描述、图片、视频或刚才脚本编导的成果，参考秋拾选音经验，只给我一个可试听、搜索、收藏和取用原件的项目音效库 HTML。"
